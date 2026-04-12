@@ -16,6 +16,7 @@ int isPrime(int num) {
     return 1; // Otherwise, it is prime
 }
 int main() {
+printf("25331A05E9\n");
     printf("Prime numbers from 1 to 100 are:\n");
     for (int i = 1; i <= 100; i++) {
         if (isPrime(i)) {
